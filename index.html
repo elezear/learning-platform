@@ -1,84 +1,106 @@
-</>HTML
+
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Portfolio Website</title>
-
+    <meta name="description" content="Welcome to Elezear's personal portfolio.">
+    <title>Home | Elezear's Portfolio</title>
     <link rel="stylesheet" href="style.css">
-    
+    <script src="script.js" defer></script>
 </head>
 <body>
-    <nav>
-        <h2>MyPortfolio</h2>
-        <ul>
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#projects">Projects</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
+
+<header class="site-header">
+    <a href="index.html" class="logo">Elezear<span>.</span></a>
+
+    <button class="menu-toggle" aria-label="Toggle navigation"
+        aria-expanded="false">
+        ☰
+    </button>
+
+    <nav class="navigation">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="projects.html">Projects</a>
+        <a href="contact.html">Contact</a>
     </nav>
+</header>
 
-    <!--Home-->
+<main>
+    <section class="hero">
+        <div class="hero-content">
+            <span class="eyebrow">WELCOME TO MY PORTFOLIO</span>
 
-    <section id="home">
-        
-        <h1>Hello, It's me</h1>
+            <h1>Hello, I'm <span>Elezear</span></h1>
 
-        <p>
-            Welcome to my personal portfolio website.
-            Web developing is fun. Hello to HTML, CSS, and JavaScript.
-        </p>
+            <h2>Aspiring Web Developer</h2>
 
-        <a href="#projects">View my projects</a>
+            <p>
+                I enjoy technology, programming, and creating useful
+                websites. I'm continuously learning new skills and
+                turning ideas into digital experiences.
+            </p>
 
-    </section>
+            <div class="hero-buttons">
+                <a href="projects.html" class="button">Explore My Projects</a>
+                <a href="about.html" class="button button-outline">About Me</a>
+            </div>
 
-    <!--About-->
-
-    <section id="about">
-        <h2>About Me</h2>
-
-        <p>
-            I am passionate about tecnology, programming, and web development.
-        </p>
-    </section>
-
-    <!--Project-->
-
-    <section id="projects">
-
-        <h2>My Projects</h2>
-
-        <div>
-            <h3>Portfolio Website</h3>
-            <p>My first personal website</p>
+            <div class="hero-tags">
+                <span>HTML</span>
+                <span>CSS</span>
+                <span>JavaScript</span>
+            </div>
         </div>
 
-        <div>
-            <h3>SmartLet Project</h3>
-            <p>A system that enable LET Takers in preparation for thier Board Exam</p>
+        <div class="hero-visual">
+            <div class="image-glow"></div>
+            <img src="images/anime-developer.png"
+                 alt="Anime developer working on a laptop"
+                 class="hero-image">
+            <div class="floating-label">Creative Developer ✨</div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="section-heading">
+            <span class="eyebrow">MY EXPERTISE</span>
+            <h2>What I Do</h2>
+            <p>Skills I'm developing as I explore web development.</p>
         </div>
 
+        <div class="cards">
+            <article class="card skill-card">
+                <div class="card-icon">🌐</div>
+                <h3>HTML</h3>
+                <p>Building the structure and content of web pages.</p>
+            </article>
+
+            <article class="card skill-card">
+                <div class="card-icon">🎨</div>
+                <h3>CSS</h3>
+                <p>Creating attractive layouts, colors, and responsive designs.</p>
+            </article>
+
+            <article class="card skill-card">
+                <div class="card-icon">⚡</div>
+                <h3>JavaScript</h3>
+                <p>Adding interactive features and functionality to websites.</p>
+            </article>
+        </div>
     </section>
 
-    <!--Contack-->
-
-    <section id="contack">
-
-        <h2> Contact Me</h2>
-        <p>zearele@gmail.com</p>
-
+    <section class="callout">
+        <h2>Let's Create Something Great!</h2>
+        <p>Explore my work or get in touch with me.</p>
+        <a href="contact.html" class="button button-light">Contact Me</a>
     </section>
+</main>
 
-    <!--Footer-->
-    <footer>
-        <p>&copy; 2026 My Portfolio Website</p>
-    </footer>
+<footer>
+    <p>© <span class="current-year"></span> Elezear's Portfolio. All rights reserved.</p>
+</footer>
 
-    <!--JS-->
-    <script src="script.js"></script>
-    
 </body>
 </html>
